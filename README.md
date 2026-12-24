@@ -28,10 +28,9 @@ Every solution follows YYYY-MM-DD_topic_name.<ext> with a short comment at the t
 
 | Day | Date | Language | Topic | Solution |
 | --- | --- | --- | --- | --- |
-| 1 | 2026-12-22 | Python | Lists, tuples, sets, and dictionaries | [Link](python/2026-12-21_list_dict_basics.py) |
-| 2 | 2026-12-23 | SQL | SELECT, WHERE, DISTINCT, ORDER BY, LIMIT | Pending |
-| 3 | 2026-12-24 | R | Vectors, factors, lists, and data.frame | Pending |
-
+| 1 | 2026-12-22 | Python | Lists, tuples, sets, and dictionaries | [Link](python/2026-12-22_list_dict_basics.py) |
+| 2 | 2026-12-23 | SQL | SELECT, WHERE, DISTINCT, ORDER BY, LIMIT | [Link](sql/2026-12-23_select_where_order.sql) |
+| 3 | 2026-12-24 | R | Vectors, factors, lists, and data.frame | [Link](r/2026-12-24_vectors_dataframes.R) |
 ## Featured Solutions
 
 - *Python:* Add link to your best Pandas/EDA script here
