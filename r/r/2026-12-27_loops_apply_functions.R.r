@@ -1,5 +1,4 @@
 # Day 6 (2026-12-27) - R: Loops, apply Family, and Custom Functions
-# Practice set for daily-data-practice repository (Base R)
 
 # 1. Write a custom function to add GST (default 18%) and round to 2 decimals
 add_gst <- function(amount, rate = 0.18) {
