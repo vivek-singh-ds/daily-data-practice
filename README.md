@@ -31,6 +31,11 @@ Every solution follows YYYY-MM-DD_topic_name.<ext> with a short comment at the t
 | 1 | 2026-12-22 | Python | Lists, tuples, sets, and dictionaries | [Link](python/2026-12-22_list_dict_basics.py) |
 | 2 | 2026-12-23 | SQL | SELECT, WHERE, DISTINCT, ORDER BY, LIMIT | [Link](sql/2026-12-23_select_where_order.sql) |
 | 3 | 2026-12-24 | R | Vectors, factors, lists, and data.frame | [Link](r/2026-12-24_vectors_dataframes.R) |
+| 4 | 2026-12-25 | Python | Loops and comprehensions | [Link](python/2026-12-25_loops_comprehensions.py) |
+| 5 | 2026-12-26 | SQL | GROUP BY and HAVING aggregations | [Link](sql/2026-12-26_groupby_having_agg.sql) |
+| 6 | 2026-12-27 | R | Loops, apply family, and functions | [Link](r/2026-12-27_loops_apply_functions.R) |
+| 7 | 2026-12-28 | Python | Dictionaries, sets, and functions | [Link](python/2026-12-28_dicts_sets_functions.py) |
+| 8 | 2026-12-29 | SQL | INNER JOIN, LEFT JOIN, and table relationships | [Link](sql/2026-12-29_joins_relationships.sql) |
 ## Featured Solutions
 
 - *Python:* Add link to your best Pandas/EDA script here
