@@ -36,6 +36,7 @@ Every solution follows YYYY-MM-DD_topic_name.<ext> with a short comment at the t
 | 6 | 2026-12-27 | R | Loops, apply family, and functions | [Link](r/2026-12-27_loops_apply_functions.R) |
 | 7 | 2026-12-28 | Python | Dictionaries, sets, and functions | [Link](python/2026-12-28_dicts_sets_functions.py) |
 | 8 | 2026-12-29 | SQL | INNER JOIN, LEFT JOIN, and table relationships | [Link](sql/2026-12-29_joins_relationships.sql) |
+| 9 | 2026-12-30 |  R | Merge() Joins, Missing Values NA & Data Cleaning | [Link](r/2026-12-30_joins_na_cleaning.R) |
 ## Featured Solutions
 
 - *Python:* Add link to your best Pandas/EDA script here
